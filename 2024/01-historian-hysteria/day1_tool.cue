@@ -73,7 +73,7 @@ command: aocDay1: {
 
 	// Construct a map of values in the left list and their frequency in the right list
 	let leftFreqInRight = {
-		let rightList = [...string] & transposedInputSorted[1]
+		let rightList = [...string] & transposedInput[1]
 		for left in uniqueLeftValues {(left): len([for elem in rightList if elem == left {true}])}
 	}
 
